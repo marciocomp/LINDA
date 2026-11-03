@@ -422,7 +422,7 @@ REDU, the research data repository of the University of Campinas, under
     publisher = {Repositório de Dados de Pesquisa da Unicamp },
     title = {{Experimental results from Horizontal and Hierarchical Split Federated Learning of LLMs on a multi-cluster continuum testbed}},
     year = {2026},
-    version = {DRAFT VERSION},
+    version = {V1},
     doi = {10.25824/redu/N72W9U},
     url = {https://doi.org/10.25824/redu/N72W9U}
 }
