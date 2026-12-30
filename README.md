@@ -408,7 +408,7 @@ missed its moment is missing rather than mislabelled.
 
 ## How to cite
 
-The paper describing LINDA has been published in the IEEE
+The paper describing LINDA has been published in IEEE
 Transactions on Parallel and Distributed Systems, under DOI
 [10.1109/TPDS.2026.3763531](https://doi.org/10.1109/TPDS.2026.3763531). 
 ```bibtex
