@@ -408,20 +408,21 @@ missed its moment is missing rather than mislabelled.
 
 ## How to cite
 
-The paper describing LINDA has been accepted for publication in IEEE
+The paper describing LINDA has been published in the IEEE
 Transactions on Parallel and Distributed Systems, under DOI
-[10.1109/TPDS.2026.3763531](https://doi.org/10.1109/TPDS.2026.3763531). The
-link resolves once the article appears on IEEE Xplore.
-
+[10.1109/TPDS.2026.3763531](https://doi.org/10.1109/TPDS.2026.3763531). 
 ```bibtex
 @article{Lopes2026LINDA,
-    author = {Lopes, Marcio and Samikwa, Eric and Braun, Torsten and Bittencourt, Luiz},
-    journal = {IEEE Transactions on Parallel and Distributed Systems},
-    title = {{LINDA: Memory-Aware Dynamic Allocation for Horizontal and Hierarchical Split Federated Learning of LLMs}},
-    year = {2026},
-    doi = {10.1109/TPDS.2026.3763531},
-    url = {https://doi.org/10.1109/TPDS.2026.3763531}
-}
+  author={Lopes, Marcio and Samikwa, Eric and Braun, Torsten and Bittencourt, Luiz},
+  journal={IEEE Transactions on Parallel and Distributed Systems}, 
+  title={LINDA: Memory-Aware Dynamic Allocation for Horizontal and Hierarchical Split Federated Learning of LLMs}, 
+  year={2027},
+  volume={38},
+  number={2},
+  pages={381-398},
+  keywords={Modeling;Memory;Training;Resource management;Federated learning;Timing;Costing;Graphics processing units;Radio access networks;Regional area networks;Large language models;split federated learning;multi-cluster distributed systems;memory-aware training;resource-aware orchestration},
+  doi={10.1109/TPDS.2026.3763531}}
+
 ```
 
 ## Data repository
